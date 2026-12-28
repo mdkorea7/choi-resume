@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdkorea7.github.io/choi-resume/sitemap.xml
